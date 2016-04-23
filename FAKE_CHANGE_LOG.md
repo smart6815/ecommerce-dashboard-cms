@@ -10,3 +10,4 @@
 2016-04-23 08:29:38 +0000 - update docs
 2016-04-23 19:33:17 +0000 - improve function
 2016-04-23 18:10:38 +0000 - update docs
+2016-04-23 17:32:50 +0000 - improve function
