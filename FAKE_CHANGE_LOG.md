@@ -13,3 +13,4 @@
 2016-04-23 17:32:50 +0000 - improve function
 2016-05-02 19:52:16 +0000 - update docs
 2016-05-03 16:50:39 +0000 - refactor module
+2016-05-03 19:53:58 +0000 - refactor module
