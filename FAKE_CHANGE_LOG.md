@@ -50,3 +50,4 @@
 2016-06-07 08:45:54 +0000 - cleanup
 2016-06-08 20:33:16 +0000 - improve function
 2016-06-08 14:16:16 +0000 - improve function
+2016-06-08 18:20:54 +0000 - refactor module
